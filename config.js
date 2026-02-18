@@ -1,0 +1,23 @@
+export const nameBand = 'DESMEON';
+export const nameSongs = [
+	"BACK FROM THE DEAD", /*1*/
+	"MY SUNSHINE", /*2*/
+	"ON THAT DAY", /*3*/
+	"HELLCAT", /*4*/
+	"UNDONE", /*5*/
+	"LIGHT YEARS AWAY", /*6*/
+	"ANOTHER SOUL", /*7*/
+	"ELYSIUM", /*8*/
+	"THEY DON'T CARE ABOUT US (DESMEON REMIX)", /*9*/
+	"JUMP IN THE FIRE", /*10*/
+	"CRUSHER-P", /*11*/
+	"ESCAPE FROM WONDERLAND", /*12*/
+	"INFINITY", /*13*/
+	"LIKE AN ASTON MARTIN", /*14*/
+	"THIS COULD BE US", /*15*/
+	"KILL THEM WITH YOUR LOVE", /*16*/
+	"HOW MUCH I LOVE YOU", /*17*/
+	"THE GIRL IN GOLDEN ROPES", /*18*/
+	"HOUSE", /*19*/
+	"LEAVE THIS PLACE BEHIND", /*20*/
+]
